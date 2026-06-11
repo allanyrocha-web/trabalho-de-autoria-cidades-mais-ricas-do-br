@@ -1,0 +1,39 @@
+body {
+    
+    background-color: #0f172a;
+     /*cor do fundo*/
+
+    font-family: Arial, Helvetica, sans-serif;
+     /*fonte do meu texto*/
+}
+
+h1 {
+     color: #00ffcc; /*cor do meu h1*/
+    text-align: center; /*centralizando o meu titulo*/
+    text-shadow: 0px 0px 10px;color: #00ffcc;/* efeito brilho neon*/
+
+} 
+h2 { color: aliceblue;}
+
+p { 
+    color: aliceblue; /*cor do texto*/
+    font-size: 16px; /* tamahno da fonte*/
+    text-align: justify; /*alinha texto*/
+    width: 60%;/*largura do paragrafo*/
+       margin: 20px auto;
+
+}
+
+a {
+   color: rgb(83, 109, 228); /*cor do link*/
+
+}
+
+img {
+     height: auto; /* mantem proorção da imagem*/
+     width: 35%; /*define largura*/
+     max-width: 400px; /*limite tamanho maximo*/
+     display: block; /*permite centralização*/
+     margin: 20px auto; /*centralizando imagem*/
+     border-radius: 10px; /*bordas arredondadas*/
+}
